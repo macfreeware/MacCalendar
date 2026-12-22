@@ -113,7 +113,7 @@ Kurulum paketi istemiyor musunuz? Her sürümde bir `MacCalendar.zip` de var: a�
 Paketi sürüm notlarındaki SHA-256 değeriyle karşılaştırın:
 
 ```bash
-shasum -a 256 ~/Downloads/MacCalendar-1.3.0.pkg
+shasum -a 256 ~/Downloads/MacCalendar-1.3.1.pkg
 ```
 
 ## Kaynak koddan derleme

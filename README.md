@@ -112,7 +112,7 @@ Prefer no installer? Each release also has a `MacCalendar.zip`: open it and drag
 Compare the package with the SHA-256 value in the release notes:
 
 ```bash
-shasum -a 256 ~/Downloads/MacCalendar-1.3.0.pkg
+shasum -a 256 ~/Downloads/MacCalendar-1.3.1.pkg
 ```
 
 ## Building from source

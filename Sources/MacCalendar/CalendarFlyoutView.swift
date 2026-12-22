@@ -176,6 +176,10 @@ public struct CalendarFlyoutView: View {
             RoundedRectangle(cornerRadius: 14, style: .continuous)
                 .strokeBorder(Color.primary.opacity(0.14), lineWidth: 1)
         )
+        // Takvim her açıldığında bugün seçili gelir; önceki açılışta tıklanan gün ya da gezilen ay kalmaz
+        .onReceive(NotificationCenter.default.publisher(for: .flyoutWillOpen)) { _ in
+            goToToday()
+        }
         .onReceive(NotificationCenter.default.publisher(for: .flyoutDidClose)) { _ in
             showSettingsPanel = false
             showAboutPanel = false
@@ -186,6 +190,12 @@ public struct CalendarFlyoutView: View {
             citySearchQuery = ""
             updateStatus = nil
         }
+    }
+
+    private func goToToday() {
+        displayedMonth = now
+        selectedDate = now
+        isPickingMonthYear = false
     }
 
     // MARK: - 1. Header Clock Section
@@ -207,9 +217,7 @@ public struct CalendarFlyoutView: View {
                     .clipShape(Capsule())
                     .contentShape(Capsule())
                     .onTapGesture {
-                        displayedMonth = now
-                        selectedDate = now
-                        isPickingMonthYear = false
+                        goToToday()
                     }
                     .padding(.top, 4)
                 }
@@ -244,9 +252,7 @@ public struct CalendarFlyoutView: View {
                         .multilineTextAlignment(.trailing)
                         .contentShape(Rectangle())
                         .onTapGesture {
-                            displayedMonth = now
-                            selectedDate = now
-                            isPickingMonthYear = false
+                            goToToday()
                         }
                         .help(settings.tr(.clickToGoToToday))
                 }

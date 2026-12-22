@@ -4,6 +4,7 @@ import Combine
 
 public extension Notification.Name {
     static let flyoutDidClose = Notification.Name("com.rafetsapanci.MacCalendar.flyoutDidClose")
+    static let flyoutWillOpen = Notification.Name("com.rafetsapanci.MacCalendar.flyoutWillOpen")
     /// Görünüm, açılır pencerenin kapanmasını ister (örn. tarayıcıda bir bağlantı açıldığında)
     static let flyoutShouldClose = Notification.Name("com.rafetsapanci.MacCalendar.flyoutShouldClose")
 }
@@ -181,6 +182,7 @@ public final class MenuBarManager: NSObject, NSWindowDelegate {
 
     public func showFlyout() {
         FlyoutClock.shared.start()
+        NotificationCenter.default.post(name: .flyoutWillOpen, object: nil)
         settings.refreshLaunchAtLoginStatus()
         // Açılış anında menü çubuğu öğesinin gerçek sağ kenarını yakala
         if let btnFrame = statusItem.button?.window?.frame, btnFrame.origin.x > 50 {
