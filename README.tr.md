@@ -60,6 +60,7 @@ Menü çubuğunda tarih ve iki saat, tıklayınca açılan takvim ve Ayarlar pan
 - **Başlık:** ülkenizin bayrağı (sistem saat dilimi ve bölgesinden), saniyeli büyük canlı saat ve tam tarih.
   İkinci saat açıkken bir kart diğer şehrin bayrağını, adını, saat farkını (örn. `+6 sa`) ve canlı saatini gösterir.
 - **Aylık takvim:** hafta sonları renkli, önceki ve sonraki ayın günleri soluk, bugün ve seçili gün vurgulu.
+- **Her açılışta bugün:** takvimi her açtığınızda bugün seçilidir ve içinde bulunulan ay görünür.
 - Herhangi bir ay ya da yıldan tek tıkla dönmek için **Bugün** düğmesi; ay başlığına tıklayarak ay ve yıl seçimi.
 - Hafta Pazartesi ya da Pazar başlar; seçim sizin.
 

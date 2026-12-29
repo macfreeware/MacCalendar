@@ -60,6 +60,7 @@ The date and both clocks in the menu bar, the calendar that opens with a click, 
 - **Header:** your country's flag (from the system time zone and region), a large live clock with seconds and the full date.
   With the second clock on, a card shows the other city's flag, name, time difference (e.g. `+6 hrs`) and live time.
 - **Month grid:** weekends in color, days of the previous and next month dimmed, today and the selected day highlighted.
+- **Opens on today:** each time you open the calendar, today is selected and the current month is shown.
 - **Today** button to jump back from any month or year; click the month title to pick a month and year.
 - Week starts on Monday or Sunday, as you choose.
 
